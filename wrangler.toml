@@ -1,0 +1,18 @@
+﻿name = "cf_ai_memory_chat"
+main = "src/index.ts"
+compatibility_date = "2025-09-22"
+workers_dev = true
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "SESSION_MEMORY"
+class_name = "SessionMemory"
+
+[[migrations]]
+tag = "v1"
+new_classes = ["SessionMemory"]
+
+[vars]
+APP_NAME = "cf_ai_memory_chat"
